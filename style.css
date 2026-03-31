@@ -6,11 +6,50 @@ html {
   font-size: 16px;
 }
 
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+}
+
+select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+}
+
+button[type="submit"] {
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+/* used in job card's company name */
 h4 {
   margin: 0;
   padding: 0;
 }
 
+/* used in job card's position name */
 h5 {
   margin: 0;
   padding: 0;
@@ -20,14 +59,17 @@ h5 {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content: flex-start;
+  justify-content: space-evenly;
   align-items: flex-start;
+}
+
+.status-list {
+  min-width: 15rem;
 }
 
 .job-applicaton-list {
   min-height: 40rem;
   min-width: 10rem;
-  margin: 0 1.5rem 0 0;
   background-color: #fff;
   padding: 1rem;
   display: flex;
@@ -49,11 +91,11 @@ h5 {
 }
 
 #job-status-list-applied {
-  background-color: #2b45bb;
+  background-color: #0000ff;
 }
 
 #job-status-list-interviewing {
-  background-color: #12f00a;
+  background-color: #00ff00;
 }
 
 #job-status-list-offered {
@@ -61,5 +103,5 @@ h5 {
 }
 
 #job-status-list-rejected {
-  background-color: #f00000;
+  background-color: #ff0000;
 }
