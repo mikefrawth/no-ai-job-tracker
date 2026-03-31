@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mike's Job Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Mike's Job Tracker</h1>
+
+    <!-- Job Application Form -->
+    <h2>Add Job Application</h2>
+    <div id="add-job-application-form-container">
+      <form id="add-job-application-form">
+        <label for="company">Company:</label>
+        <input type="text" id="company" name="company" required />
+        <br />
+        <label for="position">Position:</label>
+        <input type="text" id="position" name="position" required />
+        <br />
+        <label for="status">Status:</label>
+        <select id="status" name="status" required>
+          <option value="">Select status</option>
+          <option value="Applied">Applied</option>
+          <option value="Interviewing">Interviewing</option>
+          <option value="Offered">Offered</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+        <br />
+        <button type="submit">Add Job Application</button>
+      </form>
+    </div>
+
+    <!-- Job Applications List -->
+
+    <h2>Job Applications</h2>
+    <div id="job-applications-container">
+      <div class="">
+        <h3>Applied</h3>
+        <div id="job-status-list-applied" class="job-applicaton-list">
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="">
+        <h3>Interviewing</h3>
+        <div id="job-status-list-interviewing" class="job-applicaton-list">
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="">
+        <h3>Offered</h3>
+        <div id="job-status-list-offered" class="job-applicaton-list">
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="">
+        <h3>Rejected</h3>
+        <div id="job-status-list-rejected" class="job-applicaton-list">
+          <div class="job-application-card">
+            <h4>Company Name</h4>
+            <h5>Position</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
